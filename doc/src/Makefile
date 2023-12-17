@@ -1,7 +1,7 @@
 SPHINX_BUILD := sphinx-build
 SPHINX_INTL := sphinx-intl
 PYGETTEXT := pygettext3
-QHELPGENERATOR := qhelpgenerator
+QHELPGENERATOR := qhelpgenerator-qt5
 
 default: build-bundled
 
